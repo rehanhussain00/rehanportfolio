@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rehan Hussain | BS IT Student Portfolio</title>
+<meta name="description" content="Portfolio of Rehan Hussain, BS Information Technology student at The Islamia University of Bahawalpur, Pakistan.">
+<meta property="og:title" content="Rehan Hussain — NEXUS">
+<meta property="og:description" content="Building the future through technology.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwNTA2MTEiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIxNSIgZmlsbD0iIzlCNUNGRiIvPjxlbGxpcHNlIGN4PSIzMiIgY3k9IjMyIiByeD0iMjciIHJ5PSI5IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMEQ5RkYiIHN0cm9rZS13aWR0aD0iNCIgdHJhbnNmb3JtPSJyb3RhdGUoLTIwIDMyIDMyKSIvPjwvc3ZnPgo=">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050611;--bg2:#0B1022;--blue:#00D9FF;--purple:#9B5CFF;--text:#F4F5FF;--muted:#9298B5;
+--h:'Space Grotesk',system-ui,sans-serif;--b:'Inter',system-ui,sans-serif;--m:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.7 var(--b);overflow-x:hidden}
+h1,h2,h3{font-family:var(--h);line-height:1.1}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.mono{font-family:var(--m);font-size:.8rem;letter-spacing:.08em}
+.muted{color:var(--muted)}
+#space,.nebula{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-2}
+.nebula{z-index:-3;background:radial-gradient(50vw 40vh at 15% 20%,#9b5cff2b,transparent),radial-gradient(45vw 45vh at 85% 75%,#00d9ff1f,transparent),linear-gradient(#050611,#0B1022 50%,#050611);animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{to{filter:hue-rotate(28deg)}}
+.glass{background:#0b1022b3;border:1px solid #9b5cff3d;border-radius:20px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 20px 50px #0006,inset 0 1px #ffffff12}
+.nav{position:fixed;z-index:20;top:14px;left:50%;transform:translateX(-50%);width:min(1100px,calc(100% - 24px));display:flex;align-items:center;gap:12px;padding:10px 18px;border-radius:40px}
+.logo{font:700 1.25rem var(--h);margin-right:auto}.logo b{color:var(--blue)}
+#menu{display:flex;gap:4px}
+#menu a{padding:6px 13px;border-radius:20px;color:var(--muted);font-size:.9rem;transition:.25s}
+#menu a:hover{color:var(--text);transform:translateY(-2px)}
+#menu a.active{color:var(--text);background:#9b5cff33;box-shadow:0 0 16px #9b5cff55}
+#sound,#burger{background:none;border:1px solid #ffffff2b;color:var(--text);border-radius:20px;padding:6px 11px;cursor:pointer;font:400 .75rem var(--m)}
+#burger{display:none}#burger i{display:block;width:18px;height:2px;background:var(--text);margin:4px 0}
+section{position:relative;max-width:1100px;margin:auto;padding:110px 20px 40px}
+h2{font-size:clamp(2rem,6vw,4rem);letter-spacing:-.03em;margin-bottom:38px;text-shadow:0 0 30px #9b5cff66}
+.hero{max-width:1200px;min-height:100svh;display:flex;align-items:center;padding-top:100px}
+#planet{position:absolute;right:-4%;top:50%;width:min(680px,60vw);aspect-ratio:1;transform:translateY(-50%);z-index:-1}
+.hero-text{max-width:660px}
+.kicker{color:var(--blue)}
+h1{font-size:clamp(3rem,10vw,6.8rem);letter-spacing:-.045em;margin:6px 0 16px;text-shadow:0 0 28px #00d9ff66,0 0 60px #9b5cff66}
+.roles{color:#c3a4ff}
+.tagline{font:500 clamp(1.25rem,3vw,1.8rem) var(--h);margin:16px 0 8px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 24px;border:1px solid #00d9ff88;border-radius:30px;background:#0b1022aa;color:var(--text);font:600 .9rem var(--b);cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 24px #00d9ff77}
+.btn.primary{border:0;background:linear-gradient(100deg,var(--blue),var(--purple));color:#050611}
+.btn.small{min-height:40px;padding:6px 18px;font-size:.8rem}
+.ico{width:32px;height:32px;fill:none;stroke:var(--blue);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px #00d9ff99)}
+.grid{display:grid;gap:18px}.four{grid-template-columns:repeat(4,1fr);margin-top:36px}.three{grid-template-columns:repeat(3,1fr)}
+.info,.skill,.project{padding:24px}
+.info h3,.skill h3{margin:14px 0 6px;font-size:1.2rem}.info p,.skill p,.project p{color:var(--muted);font-size:.92rem}
+.skill:hover,.project:hover{border-color:var(--blue);box-shadow:0 0 30px #00d9ff3d}
+.split{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:center}
+.profile{padding:34px;text-align:center}.profile .mono{color:var(--muted)}
+.avatar{position:relative;width:140px;height:140px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;font:700 2.8rem var(--h);background:radial-gradient(circle at 30% 30%,#9b5cff,#0B1022 70%);box-shadow:0 0 40px #9b5cff77}
+.avatar span{position:absolute;animation:float 4s ease-in-out infinite}
+.avatar span:nth-child(1){top:-6px;left:-26px}.avatar span:nth-child(2){right:-32px;top:38px;animation-delay:-1.3s}.avatar span:nth-child(3){bottom:-10px;left:-18px;animation-delay:-2.6s}
+@keyframes float{50%{translate:0 -10px}}
+.lead{font-size:clamp(1.15rem,2.2vw,1.5rem)}
+.edu{display:flex;gap:34px;align-items:center;padding:38px;border-color:#00d9ff55}
+.cap .ico{width:100px;height:100px;animation:float 4s ease-in-out infinite}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin-top:18px}dt{color:var(--blue);font:400 .8rem/2 var(--m)}
+.preview{height:150px;border-radius:12px;margin-bottom:18px;background:#060817;border:1px solid #ffffff14;display:grid;place-items:center;overflow:hidden}
+.p1 b{width:76px;height:76px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--blue),var(--purple) 55%,#12103a);box-shadow:0 0 40px #9b5cff}
+.p2 span{color:var(--blue);font-size:1.05rem;word-spacing:14px;text-align:center}
+.p3 svg{width:90%;fill:none;stroke:var(--blue);stroke-width:2}
+.badge{color:var(--blue);display:block;margin-bottom:6px}.badge.idea{color:#c3a4ff}
+.project h3{margin-bottom:8px}.tech{margin-top:12px}.project .actions{margin-top:16px}
+.game{margin-top:22px;overflow:hidden}
+.hud{display:flex;justify-content:space-between;padding:12px 20px}.hud b{color:var(--blue);font-size:1.1rem}
+.stage{position:relative;height:min(70svh,520px);min-height:340px}
+#game{display:block;width:100%;height:100%;background:#03040d}
+.playing #game{touch-action:none}
+#overlay{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;padding:20px;background:#050611b8}
+#overlay h3{font-size:2rem}
+.timeline{list-style:none;position:relative;padding-left:46px}
+.timeline::before,#beam{content:"";position:absolute;left:12px;top:0;width:3px;height:100%;background:#ffffff17;border-radius:3px}
+#beam{display:block;height:0;background:var(--blue);box-shadow:0 0 16px var(--blue)}
+.timeline li{position:relative;margin-bottom:22px}
+.timeline li::before{content:"";position:absolute;left:-41px;top:26px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.timeline .glass{padding:22px 26px}.timeline .mono{color:var(--blue)}.timeline p{color:var(--muted)}
+form{display:grid;gap:14px;max-width:620px;padding:28px;margin-top:28px}
+label{display:grid;gap:6px;font-size:.85rem}
+input,textarea{width:100%;background:#050611cc;border:1px solid #ffffff2b;border-radius:10px;padding:12px;color:var(--text);font:400 1rem var(--b)}
+[aria-invalid=true]{border-color:#ff6b8a}
+#status{color:var(--blue);min-height:1.5em}
+#nocontact{margin-top:24px}
+footer{text-align:center;padding:90px 20px 60px;margin-top:80px;border-top:1px solid #9b5cff33;background:radial-gradient(60% 100% at 50% 100%,#9b5cff30,transparent)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:22px;color:var(--muted)}
+footer .actions{justify-content:center;color:var(--blue)}
+#top{position:fixed;right:18px;bottom:18px;z-index:15;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--blue);opacity:0;visibility:hidden;transition:.3s}
+#top.show{opacity:1;visibility:visible}
+#loader{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;gap:20px;align-items:center;justify-content:center;transition:.6s;animation:bail 0s 5s forwards}
+#loader.done{opacity:0;visibility:hidden}
+@keyframes bail{to{visibility:hidden}}
+.orbit{width:70px;height:70px;border-radius:50%;border:2px solid #9b5cff44;border-top-color:var(--blue);animation:spin 1s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+#cursor,#glow{position:fixed;left:0;top:0;pointer-events:none;border-radius:50%;display:none}
+#cursor{width:22px;height:22px;margin:-11px;border:1.5px solid var(--blue);box-shadow:0 0 14px var(--blue);z-index:60}
+#glow{width:420px;height:420px;margin:-210px;background:radial-gradient(#9b5cff1f,transparent 65%);z-index:-1}
+@media(pointer:fine){.mouse #cursor,.mouse #glow{display:block}}
+.js .reveal{opacity:0;translate:0 40px;transition:opacity .7s,translate .7s,transform .2s,box-shadow .3s,border-color .3s}
+.js .reveal.in{opacity:1;translate:0 0}
+.w{display:inline-block;white-space:nowrap}
+.js .u{display:inline-block;opacity:0;transform:translateY(.5em);transition:.5s}
+.js .in .u{opacity:1;transform:none}
+@media(max-width:920px){.four{grid-template-columns:1fr 1fr}.three{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}
+#burger{display:block}
+#menu{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;padding:12px;background:#0b1022f7;border:1px solid #9b5cff55;border-radius:20px}
+#menu.open{display:flex}#menu a{padding:12px}
+#planet{width:115vw;right:-45%;top:35%;opacity:.55}}
+@media(max-width:600px){.four,.three{grid-template-columns:1fr}.edu{flex-direction:column;padding:26px}.edu h3{font-size:1.15rem}section{padding-top:80px}h2{font-size:1.9rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js .reveal,.js .u{opacity:1;translate:none;transform:none}#loader{display:none}}
+main,footer{overflow-x:clip}
+</style>
+</head>
+<body>
+<div id="loader" aria-hidden="true"><div class="orbit"></div><span class="mono">ENTERING NEXUS</span></div>
+<canvas id="space" aria-hidden="true"></canvas>
+<div class="nebula" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div><div id="cursor" aria-hidden="true"></div>
+
+<header class="nav glass">
+  <a class="logo" href="#home">REHAN<b>.</b></a>
+  <nav id="menu" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#playground">Playground</a><a href="#contact">Contact</a></nav>
+  <button id="sound" type="button" aria-pressed="false" aria-label="Sound">♪ off</button>
+  <button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <canvas id="planet" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <p class="mono kicker">HELLO, I'M</p>
+    <h1 class="chars">REHAN HUSSAIN</h1>
+    <p class="mono roles">BS IT STUDENT | TECH ENTHUSIAST | FUTURE DEVELOPER</p>
+    <p class="tagline">Building the Future Through Technology.</p>
+    <p class="muted">Exploring technology, creating digital experiences, and turning innovative ideas into reality.</p>
+    <div class="actions"><a class="btn primary" href="#about">Explore My Universe</a><a class="btn" href="#projects">View My Projects</a></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="chars">ABOUT ME</h2>
+  <div class="split">
+    <div class="glass profile reveal tilt">
+      <div class="avatar">RH<span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M11 7.2L6 17M13 7.2l5 9.8M7.5 19h9"/></svg></span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span></div>
+      <h3>Rehan Hussain</h3><p class="mono">BS INFORMATION TECHNOLOGY</p>
+    </div>
+    <p class="words lead">I'm Rehan Hussain, an Information Technology student at The Islamia University of Bahawalpur. I'm passionate about technology, problem-solving, networking, and exploring innovative digital solutions. My goal is to continuously improve my technical skills and build meaningful projects that make a difference.</p>
+  </div>
+  <div class="grid four"><article class="glass info reveal tilt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V17c3 2.5 9 2.5 12 0v-5.5M22 9v6"/></svg><h3>Education</h3><p>BS Information Technology at The Islamia University of Bahawalpur.</p></article><article class="glass info reveal tilt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><h3>Technology</h3><p>Curious about how software and digital tools work.</p></article><article class="glass info reveal tilt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M11 7.2L6 17M13 7.2l5 9.8M7.5 19h9"/></svg><h3>Networking</h3><p>Interested in how devices connect and communicate.</p></article><article class="glass info reveal tilt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12.7V18h8v-3.3A7 7 0 0012 2z"/></svg><h3>Innovation</h3><p>Exploring ideas that solve real problems.</p></article></div>
+</section>
+
+<section id="education">
+  <h2 class="chars">EDUCATION</h2>
+  <article class="glass edu reveal tilt">
+    <div class="cap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V17c3 2.5 9 2.5 12 0v-5.5M22 9v6"/></svg></div>
+    <div><h3>THE ISLAMIA UNIVERSITY OF BAHAWALPUR</h3>
+    <dl><dt>Degree</dt><dd>BS Information Technology</dd><dt>Student</dt><dd>Rehan Hussain</dd><dt>Location</dt><dd>Pakistan</dd></dl></div>
+  </article>
+</section>
+
+<section id="skills">
+  <h2 class="chars">MY TECHNICAL UNIVERSE</h2>
+  <div class="grid three"><article class="glass skill reveal tilt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>Python</h3><p>A readable language for scripts, logic and automation.</p></article><article class="glass skill reveal tilt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16l-1.5 16L12 21l-6.500-2z"/><path d="M8 7h8l-.5 8-3.5 1-3.5-1"/></svg><h3>HTML5</h3><p>The structure and meaning behind every web page.</p></article><article class="glass skill reveal tilt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16l-1.5 16L12 21l-6.5-2z"/><path d="M8 7h8l-8 5h7.500l-.5 4-3 1-3-1"/></svg><h3>CSS3</h3><p>Layout, colour and motion for responsive design.</p></article><article class="glass skill reveal tilt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M11 7.2L6 17M13 7.2l5 9.8M7.5 19h9"/></svg><h3>Networking</h3><p>Connecting devices, protocols and the internet.</p></article><article class="glass skill reveal tilt" data-js hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M10 11v6c0 1-2 1.500-3 0M17 12c-1-1.500-4-1-3.500.8s3.800 1 3.5 3-3 2-4 .500"/></svg><h3>JavaScript</h3><p>Interactivity and behaviour for the web.</p></article><article class="glass skill reveal tilt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h4a2.5 2.5 0 115 0h4v4a2.5 2.5 0 110 5v4H4z"/></svg><h3>Problem Solving</h3><p>Breaking big problems into small, clear steps.</p></article></div>
+</section>
+
+<section id="projects">
+  <h2 class="chars">PROJECTS THAT DEFINE MY JOURNEY</h2>
+  <div class="grid three">
+    <article class="glass project reveal tilt">
+      <div class="preview p1" role="img" aria-label="Portfolio preview"><b></b></div>
+      <span class="mono badge">LIVE</span><h3>Personal Portfolio Website</h3>
+      <p>This space-themed site, with an animated universe and a playable game.</p>
+      <p class="mono tech">HTML · CSS · JavaScript · Canvas</p>
+      <div class="actions"><a class="btn small" data-link="portfolioLive" data-fallback="#home">Live Demo</a><a class="btn small" data-link="portfolioRepo">GitHub</a></div>
+    </article>
+    <article class="glass project reveal tilt">
+      <div class="preview p2" role="img" aria-label="Calculator concept"><span class="mono">7 8 9 ÷<br>4 5 6 ×<br>1 2 3 −<br>0 . = +</span></div>
+      <span class="mono badge idea">PROJECT IDEA</span><h3>Smart Calculator</h3>
+      <p>A planned calculator with a clean interface and keyboard support.</p>
+      <p class="mono tech">Planned: HTML · CSS · JavaScript</p>
+    </article>
+    <article class="glass project reveal tilt">
+      <div class="preview p3" role="img" aria-label="Network dashboard concept"><svg viewBox="0 0 200 100"><path d="M0 75L30 55 55 68 85 30 115 50 145 20 170 45 200 25"/></svg></div>
+      <span class="mono badge idea">PROJECT IDEA</span><h3>Network Monitoring Dashboard</h3>
+      <p>A planned dashboard to show device status and network activity.</p>
+      <p class="mono tech">Planned: Python · Networking</p>
+    </article>
+  </div>
+</section>
+
+<section id="playground">
+  <h2 class="chars">SPACE SURVIVOR</h2>
+  <p class="muted">Dodge the asteroids. Arrow keys or WASD on a computer, drag your finger on a phone. P to pause.</p>
+  <div class="game glass">
+    <div class="hud mono"><span>SCORE <b id="score">0</b></span><span>BEST <b id="best">0</b></span></div>
+    <div class="stage"><canvas id="game" aria-label="Space Survivor game"></canvas>
+      <div id="overlay"><h3 id="otitle">Ready, pilot?</h3><p id="otext">Survive as long as you can.</p><button id="play" class="btn primary" type="button">PLAY GAME</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <h2 class="chars">MY JOURNEY</h2>
+  <ol class="timeline"><i id="beam"></i><li class="reveal"><div class="glass"><span class="mono">STAGE 01</span><h3>Technology Exploration</h3><p>Discovering computers, the web and what can be built with them.</p></div></li><li class="reveal"><div class="glass"><span class="mono">STAGE 02</span><h3>University Life</h3><p>Studying BS Information Technology at The Islamia University of Bahawalpur.</p></div></li><li class="reveal"><div class="glass"><span class="mono">STAGE 03</span><h3>Skill Development</h3><p>Learning and practising programming, web and networking.</p></div></li><li class="reveal"><div class="glass"><span class="mono">STAGE 04</span><h3>Project Building</h3><p>Turning what I learn into working projects.</p></div></li><li class="reveal"><div class="glass"><span class="mono">STAGE 05</span><h3>Future Goals</h3><p>Keep improving and build meaningful things that make a difference.</p></div></li></ol>
+</section>
+
+<section id="contact">
+  <h2 class="chars">LET'S BUILD SOMETHING AMAZING TOGETHER.</h2>
+  <p class="muted">Have an idea, a project, or an opportunity? Let's connect and create something meaningful.</p>
+  <div class="actions socials"><a class="btn" data-link="email">Email</a><a class="btn" data-link="github">GitHub</a><a class="btn" data-link="linkedin">LinkedIn</a></div>
+  <form id="form" class="glass" novalidate hidden>
+    <label>Name<input name="name" autocomplete="name" required maxlength="80"></label>
+    <label>Your email<input name="from" type="email" autocomplete="email" required maxlength="120"></label>
+    <label>Message<textarea name="message" rows="5" required minlength="10" maxlength="1500"></textarea></label>
+    <button class="btn primary" type="submit">Open in email app</button>
+    <p id="status" role="status"></p>
+  </form>
+  <p id="nocontact" class="mono muted">Contact links coming soon.</p>
+</section>
+</main>
+
+<footer>
+  <h3>REHAN HUSSAIN</h3>
+  <p class="muted">Designed with curiosity. Built with passion.</p>
+  <nav aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#playground">Playground</a><a href="#contact">Contact</a></nav>
+  <div class="actions socials"><a data-link="email">Email</a><a data-link="github">GitHub</a><a data-link="linkedin">LinkedIn</a></div>
+</footer>
+<a id="top" href="#home" aria-label="Back to top">↑</a>
+<script>
+// ===== APNI DETAILS YAHAN LIKHEIN =====
+// Khali ("") cheez website par nazar nahi aayegi. Sirf asli details likhein.
+window.SITE = {
+  email: "",                // e.g. "naam@gmail.com"
+  github: "",               // poora link: "https://github.com/your-username"
+  linkedin: "",             // poora link
+  portfolioRepo: "",        // is website ki repo ka link
+  portfolioLive: "",        // publish hone ke baad website ka link
+  knowsJavaScript: false    // JavaScript seekh li ho to true karein
+};
+</script>
+<script>
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const small = matchMedia('(max-width: 700px)').matches;
+  const dpr = Math.min(devicePixelRatio || 1, small ? 1.5 : 2);
+  const sky = document.getElementById('space'), s = sky.getContext('2d');
+  const pc = document.getElementById('planet'), p = pc.getContext('2d');
+  let W, H, S, mx = 0, my = 0, tx = 0, ty = 0, shoot = null;
+  const R = Math.random;
+  const stars = Array.from({ length: small ? 800 : 2000 }, () => ({ x: R(), y: R(), z: R() * .9 + .1 }));
+  const orbs = Array.from({ length: small ? 5 : 12 }, (_, i) => ({ x: R(), y: R(), r: 2 + R() * 3, c: i % 2 ? '#00D9FF' : '#9B5CFF' }));
+  const N = small ? 500 : 900;
+  const surface = Array.from({ length: N }, (_, i) => {
+    const y = 1 - 2 * (i + .5) / N, r = Math.sqrt(1 - y * y), a = i * 2.39996;
+    return [Math.cos(a) * r, y, Math.sin(a) * r, Math.sin(a * .07) + Math.cos(y * 7) > .3];
+  });
+  const galaxy = Array.from({ length: small ? 220 : 500 }, (_, i) => {
+    const d = .3 + R() * .68;
+    return { d, a: (i % 3) * 2.094 + d * 4 + (R() - .5) * .6 };
+  });
+
+  function size() {
+    W = innerWidth; H = innerHeight;
+    sky.width = W * dpr; sky.height = H * dpr; s.setTransform(dpr, 0, 0, dpr, 0, 0);
+    S = pc.clientWidth;
+    pc.width = pc.height = S * dpr; p.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (still) draw(0);
+  }
+
+  function drawSky(t) {
+    s.clearRect(0, 0, W, H);
+    for (const o of stars) {
+      const x = (((o.x * W + t * .004 * o.z + mx * 24 * o.z) % W) + W) % W;
+      const y = (((o.y * H - scrollY * .12 * o.z + my * 24 * o.z) % H) + H) % H;
+      s.globalAlpha = .25 + o.z * .6;
+      s.fillStyle = '#F4F5FF';
+      s.fillRect(x, y, o.z * 1.7, o.z * 1.7);
+    }
+    for (const o of orbs) {
+      s.globalAlpha = .35; s.fillStyle = s.shadowColor = o.c; s.shadowBlur = 16;
+      s.beginPath();
+      s.arc(o.x * W + Math.sin(t / 3000 + o.r) * 30, o.y * H + Math.cos(t / 4000 + o.r * 2) * 30, o.r, 0, 7);
+      s.fill();
+    }
+    s.shadowBlur = 0;
+    if (!shoot && !still && R() < .004) shoot = { x: R() * W, y: R() * H * .4, life: 1 };
+    if (shoot) {
+      const g = s.createLinearGradient(shoot.x, shoot.y, shoot.x - 120, shoot.y - 60);
+      g.addColorStop(0, '#00D9FF'); g.addColorStop(1, 'transparent');
+      s.globalAlpha = Math.max(shoot.life, 0); s.strokeStyle = g; s.lineWidth = 2;
+      s.beginPath(); s.moveTo(shoot.x, shoot.y); s.lineTo(shoot.x - 120, shoot.y - 60); s.stroke();
+      shoot.x += 10; shoot.y += 5; shoot.life -= .02;
+      if (shoot.life <= 0) shoot = null;
+    }
+    s.globalAlpha = 1;
+  }
+
+  function drawPlanet(t) {
+    const k = Math.min(scrollY / (H * .9), 1);   // scroll progress
+    pc.style.visibility = k >= 1 ? 'hidden' : 'visible';
+    if (k >= 1) return;
+    p.clearRect(0, 0, S, S);
+    p.save();
+    p.globalAlpha = 1 - k;
+    p.translate(S / 2 + mx * 18 + k * S * .2, S / 2 + my * 18 - k * S * .1);
+    p.scale(1 - k * .55, 1 - k * .55);
+    const r = S * .27;
+
+    for (const g of galaxy) {
+      const a = g.a + t / 22000;
+      p.fillStyle = g.d > .65 ? '#9B5CFF' : '#00D9FF';
+      p.globalAlpha = (1 - k) * .45;
+      p.fillRect(Math.cos(a) * g.d * S * .49, Math.sin(a) * g.d * S * .25, 1.6, 1.6);
+    }
+    p.globalAlpha = 1 - k;
+
+    const ring = (from) => {
+      p.save(); p.rotate(-.35 + mx * .08);
+      [[1.5, '#00D9FF', 2.5], [1.62, '#9B5CFF', 6], [1.75, '#9B5CFF88', 1]].forEach(([m, c, w]) => {
+        p.strokeStyle = c; p.lineWidth = w;
+        p.beginPath(); p.ellipse(0, 0, r * m, r * m * (.27 + my * .05), 0, from, from + Math.PI); p.stroke();
+      });
+      p.restore();
+    };
+    ring(Math.PI);   // back half
+
+    const g = p.createRadialGradient(-r * .45, -r * .45, r * .1, 0, 0, r);
+    g.addColorStop(0, '#4a7dff'); g.addColorStop(.45, '#42208f'); g.addColorStop(1, '#090a24');
+    p.shadowColor = '#9B5CFF'; p.shadowBlur = 50; p.fillStyle = g;
+    p.beginPath(); p.arc(0, 0, r, 0, 7); p.fill();
+    p.shadowBlur = 0;
+
+    const spin = t / 7000 + k * 4 + mx * .5, cs = Math.cos(spin), sn = Math.sin(spin), tilt = .35 + my * .3;
+    const ct = Math.cos(tilt), st = Math.sin(tilt);
+    for (const [x, y, z, land] of surface) {
+      const x1 = x * cs + z * sn, z1 = z * cs - x * sn;
+      const y2 = y * ct - z1 * st, z2 = y * st + z1 * ct;
+      if (z2 < 0) continue;
+      p.globalAlpha = (1 - k) * z2 * (land ? .9 : .22);
+      p.fillStyle = land ? '#00D9FF' : '#c3a4ff';
+      p.fillRect(x1 * r, y2 * r, land ? 2.4 : 1.4, land ? 2.4 : 1.4);
+    }
+    p.globalAlpha = 1 - k;
+    ring(0);         // front half
+    p.restore();
+  }
+
+  function draw(t) { drawSky(t); drawPlanet(t); }
+  function loop(t) {
+    mx += (tx - mx) * .05; my += (ty - my) * .05;
+    draw(t);
+    requestAnimationFrame(loop);
+  }
+  addEventListener('pointermove', e => { tx = e.clientX / W - .5; ty = e.clientY / H - .5; }, { passive: true });
+  addEventListener('resize', size);
+  size();
+  if (still) addEventListener('scroll', () => draw(0), { passive: true });
+  else requestAnimationFrame(loop);
+})();
+</script>
+<script>
+(() => {
+  const $ = (q, el = document) => el.querySelector(q), $$ = (q, el = document) => [...el.querySelectorAll(q)];
+  const cfg = window.SITE || {};
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.add('js');
+
+  // Loading screen
+  const done = () => $('#loader').classList.add('done');
+  setTimeout(done, 900);
+
+  // Real links only: empty ones are hidden
+  $$('[data-link]').forEach(a => {
+    const key = a.dataset.link;
+    let url = (cfg[key] || '').trim() || a.dataset.fallback || '';
+    if (!url) { a.hidden = true; return; }
+    if (key === 'email') url = 'mailto:' + url;
+    a.href = url;
+    if (url.startsWith('http')) { a.target = '_blank'; a.rel = 'noopener'; }
+  });
+  if (cfg.knowsJavaScript) $('[data-js]').hidden = false;
+
+  // Split text for character / word reveals
+  $$('.chars, .words').forEach(el => {
+    const byChar = el.classList.contains('chars'), text = el.textContent.trim();
+    const holder = document.createElement('span');
+    holder.setAttribute('aria-hidden', 'true');
+    let i = 0;
+    text.split(' ').forEach((word, n) => {
+      const w = document.createElement('span'); w.className = 'w';
+      (byChar ? [...word] : [word]).forEach(c => {
+        const u = document.createElement('span');
+        u.className = 'u'; u.textContent = c;
+        u.style.transitionDelay = (i++ * (byChar ? 28 : 40)) + 'ms';
+        w.append(u);
+      });
+      if (n) holder.append(' ');
+      holder.append(w);
+    });
+    const sr = document.createElement('span');
+    sr.textContent = text;
+    sr.style.cssText = 'position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)';
+    el.replaceChildren(sr, holder);
+  });
+
+  // Reveal on scroll, staggered
+  const io = new IntersectionObserver(list => list.filter(e => e.isIntersecting).forEach((e, i) => {
+    e.target.style.transitionDelay = i * 90 + 'ms';
+    e.target.classList.add('in');
+    io.unobserve(e.target);
+    setTimeout(() => e.target.style.transitionDelay = '', 1200);
+  }), { threshold: .12 });
+  $$('.reveal, .chars, .words').forEach(el => io.observe(el));
+
+  // Scroll: active nav, timeline beam, back-to-top
+  const sections = $$('main section'), links = $$('#menu a'), line = $('.timeline');
+  function onScroll() {
+    let cur = 'home';
+    sections.forEach(s => { if (s.getBoundingClientRect().top < innerHeight * .45) cur = s.id; });
+    const nav = { education: 'about', journey: 'playground' }[cur] || cur;
+    links.forEach(a => a.classList.toggle('active', a.hash === '#' + nav));
+    const r = line.getBoundingClientRect();
+    $('#beam').style.height = Math.max(0, Math.min(1, (innerHeight * .7 - r.top) / r.height)) * 100 + '%';
+    $('#top').classList.toggle('show', scrollY > 600);
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Mobile menu
+  const burger = $('#burger'), menu = $('#menu');
+  const setMenu = open => { menu.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); };
+  burger.onclick = () => setMenu(!menu.classList.contains('open'));
+  links.forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+  // Cursor, light and 3D tilt (mouse only)
+  if (matchMedia('(pointer: fine)').matches && !still) {
+    addEventListener('pointermove', e => {
+      document.body.classList.add('mouse');
+      const t = `translate(${e.clientX}px,${e.clientY}px)`;
+      $('#cursor').style.transform = $('#glow').style.transform = t;
+    }, { passive: true });
+    $$('.tilt').forEach(c => {
+      c.addEventListener('pointermove', e => {
+        const r = c.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        c.style.transform = `perspective(800px) rotateX(${-y * 8}deg) rotateY(${x * 8}deg)`;
+      });
+      c.addEventListener('pointerleave', () => c.style.transform = '');
+    });
+  }
+
+  // Sound (off by default)
+  let ac;
+  const btn = $('#sound');
+  function beep(freq, len = .12) {
+    if (!ac || btn.getAttribute('aria-pressed') !== 'true') return;
+    const o = ac.createOscillator(), g = ac.createGain();
+    o.frequency.value = freq;
+    g.gain.setValueAtTime(.05, ac.currentTime);
+    g.gain.exponentialRampToValueAtTime(.001, ac.currentTime + len);
+    o.connect(g).connect(ac.destination);
+    o.start(); o.stop(ac.currentTime + len);
+  }
+  window.beep = beep;
+  btn.onclick = () => {
+    const on = btn.getAttribute('aria-pressed') !== 'true';
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (on && AC) { ac = ac || new AC(); ac.resume(); }
+    btn.setAttribute('aria-pressed', on);
+    btn.textContent = on ? '♪ on' : '♪ off';
+    beep(660);
+  };
+  $$('.btn, #menu a').forEach(b => b.addEventListener('click', () => beep(520, .07)));
+
+  // Contact form: opens the visitor's email app
+  const form = $('#form');
+  if ((cfg.email || '').trim()) {
+    form.hidden = false;
+    $('#nocontact').hidden = true;
+  } else if ((cfg.github || cfg.linkedin || '').trim()) $('#nocontact').hidden = true;
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const fields = [...form.elements].filter(f => f.name);
+    fields.forEach(f => { f.value = f.value.trim(); f.setAttribute('aria-invalid', !f.checkValidity()); });
+    const bad = fields.find(f => !f.checkValidity());
+    if (bad) {
+      $('#status').textContent = 'Please check this field: ' + bad.parentElement.firstChild.textContent;
+      bad.focus(); return;
+    }
+    const d = new FormData(form);
+    location.href = `mailto:${cfg.email}?subject=${encodeURIComponent('Portfolio message from ' + d.get('name'))}&body=${encodeURIComponent(d.get('message') + '\n\nReply to: ' + d.get('from'))}`;
+    $('#status').textContent = 'Your email app should open. Press Send there to deliver the message.';
+  });
+})();
+</script>
+<script>
+(() => {
+  const cv = document.getElementById('game'), c = cv.getContext('2d');
+  const box = cv.closest('.game'), overlay = document.getElementById('overlay');
+  const $ = id => document.getElementById(id);
+  const keys = new Set(), R = Math.random;
+  let W, H, ship, rocks, bits, time, spawn, state = 'idle', last = 0, drag = null, best = 0;
+  try { best = +localStorage.getItem('survivorBest') || 0; } catch {}
+  $('best').textContent = best;
+
+  function size() {
+    const d = Math.min(devicePixelRatio || 1, 2);
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = W * d; cv.height = H * d; c.setTransform(d, 0, 0, d, 0, 0);
+    if (ship) { ship.x = Math.min(ship.x, W); ship.y = Math.min(ship.y, H); }
+    render();
+  }
+
+  function reset() {
+    ship = { x: W / 2, y: H / 2, vx: 0, vy: 0, a: 0 };
+    rocks = []; bits = []; time = 0; spawn = .8;
+  }
+
+  function burst(x, y, n, color, speed) {
+    for (let i = 0; i < n; i++) {
+      const a = R() * 7, v = R() * speed;
+      bits.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: .3 + R() * .5, color });
+    }
+  }
+
+  function addRock() {
+    const side = R() * 4 | 0, r = 10 + R() * 20;
+    const x = side === 0 ? -r : side === 1 ? W + r : R() * W;
+    const y = side === 2 ? -r : side === 3 ? H + r : R() * H;
+    const a = Math.atan2(ship.y - y, ship.x - x) + (R() - .5) * .8;
+    const v = 70 + R() * 60 + Math.min(time * 3, 180);
+    rocks.push({ x, y, r, vx: Math.cos(a) * v, vy: Math.sin(a) * v, rot: 0, spin: (R() - .5) * 3,
+      shape: Array.from({ length: 9 }, () => .75 + R() * .3) });
+  }
+
+  function update(dt) {
+    time += dt;
+    const ax = (keys.has('arrowright') || keys.has('d')) - (keys.has('arrowleft') || keys.has('a'));
+    const ay = (keys.has('arrowdown') || keys.has('s')) - (keys.has('arrowup') || keys.has('w'));
+    const ease = Math.min(dt * 9, 1);
+    ship.vx += (ax * 330 - ship.vx) * ease;
+    ship.vy += (ay * 330 - ship.vy) * ease;
+    const px = ship.x, py = ship.y;
+    ship.x = Math.max(14, Math.min(W - 14, ship.x + ship.vx * dt));
+    ship.y = Math.max(14, Math.min(H - 14, ship.y + ship.vy * dt));
+    const dx = ship.x - px, dy = ship.y - py;
+    if (Math.hypot(dx, dy) > .3) ship.a = Math.atan2(dx, -dy);
+    if (R() < .7) burst(ship.x - Math.sin(ship.a) * 12, ship.y + Math.cos(ship.a) * 12, 1, '#00D9FF', 40);
+
+    if ((spawn -= dt) <= 0) { addRock(); spawn = Math.max(.25, .85 - time * .012); }
+    for (const r of rocks) {
+      r.x += r.vx * dt; r.y += r.vy * dt; r.rot += r.spin * dt;
+      if (Math.hypot(r.x - ship.x, r.y - ship.y) < r.r * .85 + 9) return over();
+    }
+    rocks = rocks.filter(r => r.x > -80 && r.x < W + 80 && r.y > -80 && r.y < H + 80);
+    $('score').textContent = Math.floor(time * 10);
+  }
+
+  function particles(dt) {
+    for (const b of bits) { b.x += b.vx * dt; b.y += b.vy * dt; b.life -= dt; }
+    bits = bits.filter(b => b.life > 0);
+  }
+
+  function render() {
+    c.clearRect(0, 0, W, H);
+    c.strokeStyle = '#9b5cff1c'; c.lineWidth = 1;
+    c.beginPath();
+    for (let x = 0; x < W; x += 44) { c.moveTo(x, 0); c.lineTo(x, H); }
+    for (let y = 0; y < H; y += 44) { c.moveTo(0, y); c.lineTo(W, y); }
+    c.stroke();
+    if (!ship) return;
+    for (const b of bits) { c.globalAlpha = Math.min(b.life * 2, 1); c.fillStyle = b.color; c.fillRect(b.x, b.y, 3, 3); }
+    c.globalAlpha = 1;
+    c.shadowBlur = 12; c.lineWidth = 2;
+    for (const r of rocks) {
+      c.save(); c.translate(r.x, r.y); c.rotate(r.rot);
+      c.beginPath();
+      r.shape.forEach((m, i) => { const a = i / r.shape.length * 6.283; c.lineTo(Math.cos(a) * r.r * m, Math.sin(a) * r.r * m); });
+      c.closePath();
+      c.fillStyle = '#191436'; c.fill(); c.strokeStyle = c.shadowColor = '#9B5CFF'; c.stroke();
+      c.restore();
+    }
+    if (state !== 'over') {
+      c.save(); c.translate(ship.x, ship.y); c.rotate(ship.a);
+      c.beginPath(); c.moveTo(0, -16); c.lineTo(12, 12); c.lineTo(0, 6); c.lineTo(-12, 12); c.closePath();
+      c.fillStyle = '#F4F5FF'; c.shadowColor = c.strokeStyle = '#00D9FF'; c.fill(); c.stroke();
+      c.restore();
+    }
+    c.shadowBlur = 0;
+  }
+
+  function loop(now) {
+    if (state !== 'play' && !(state === 'over' && bits.length)) return;
+    const dt = Math.max(0, Math.min((now - last) / 1000, .04)); last = now;
+    particles(dt);
+    if (state === 'play') update(dt);
+    render();
+    requestAnimationFrame(loop);
+  }
+
+  function show(title, text, label) {
+    $('otitle').textContent = title; $('otext').textContent = text; $('play').textContent = label;
+    overlay.hidden = false;
+    box.classList.remove('playing');
+    keys.clear(); drag = null;
+  }
+
+  function over() {
+    state = 'over';
+    burst(ship.x, ship.y, 60, '#00D9FF', 220);
+    burst(ship.x, ship.y, 40, '#9B5CFF', 160);
+    const score = Math.floor(time * 10);
+    const record = score > best;
+    if (record) { best = score; try { localStorage.setItem('survivorBest', best); } catch {} }
+    $('score').textContent = score; $('best').textContent = best;
+    window.beep?.(110, .5);
+    show('Game Over', `Score ${score}${record ? ' · New best!' : ''}`, 'RESTART');
+  }
+
+  function run() {
+    state = 'play'; overlay.hidden = true; box.classList.add('playing');
+    last = performance.now(); requestAnimationFrame(loop);
+  }
+  function pause() {
+    if (state !== 'play') return;
+    state = 'pause';
+    show('Paused', 'Take a breath, pilot.', 'RESUME');
+  }
+  $('play').onclick = () => {
+    if (state !== 'pause') reset();
+    $('play').blur(); run(); window.beep?.(880);
+  };
+
+  const wanted = ['arrowup', 'arrowdown', 'arrowleft', 'arrowright', 'w', 'a', 's', 'd'];
+  addEventListener('keydown', e => {
+    if (state !== 'play') return;
+    const k = e.key.toLowerCase();
+    if (k === 'p' || k === 'escape') return pause();
+    if (wanted.includes(k)) { e.preventDefault(); keys.add(k); }
+  });
+  addEventListener('keyup', e => keys.delete(e.key.toLowerCase()));
+
+  // Touch / mouse drag: ship moves with the finger
+  cv.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY }; cv.setPointerCapture(e.pointerId); });
+  cv.addEventListener('pointermove', e => {
+    if (!drag || state !== 'play') return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    ship.x = Math.max(14, Math.min(W - 14, ship.x + dx * 1.2));
+    ship.y = Math.max(14, Math.min(H - 14, ship.y + dy * 1.2));
+    if (Math.hypot(dx, dy) > 1) ship.a = Math.atan2(dx, -dy);
+    drag = { x: e.clientX, y: e.clientY };
+  });
+  ['pointerup', 'pointercancel'].forEach(n => cv.addEventListener(n, () => drag = null));
+
+  new IntersectionObserver(([e]) => { if (e.intersectionRatio < .3) pause(); }, { threshold: .3 }).observe(cv);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
+  addEventListener('resize', size);
+  size();
+})();
+</script>
+</body>
+</html>
